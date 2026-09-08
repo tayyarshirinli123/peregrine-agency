@@ -146,12 +146,8 @@ strong{font-weight:600}
 .head__in{display:flex;align-items:center;justify-content:space-between;gap:var(--s-4);
   height:var(--head-h);padding-inline:var(--gut);max-width:1560px;margin-inline:auto}
 .brand{display:flex;align-items:center;gap:.6rem}
-.brand svg{width:30px;height:30px;flex:none}
-.brand svg .sil{fill:currentColor}
-.brand svg .cheek{fill:var(--paper)}
-.brand svg .eye{fill:var(--red)}
-.brand svg .pupil{fill:var(--ink)}
-.brand b{font-family:var(--f-display);font-weight:500;font-size:.98rem;letter-spacing:-.02em}
+.brand__mark{height:30px;width:auto;flex:none}
+.brand__type{height:15px;width:auto;flex:none}
 .head nav{display:flex;gap:var(--s-4);align-items:center}
 .head nav a{font-family:var(--f-mono);font-size:var(--t-xs);letter-spacing:.1em;text-transform:uppercase;
   padding:.35rem 0;position:relative;color:var(--graphite);transition:color .18s linear}

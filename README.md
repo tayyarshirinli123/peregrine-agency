@@ -32,7 +32,8 @@ istənilən statik hostinqə (GitHub Pages, Netlify, Cloudflare Pages, adi nginx
 │   ├── css/fonts.css         # @font-face (self-hosted)
 │   ├── fonts/*.woff2         # Archivo · Inter Tight · JetBrains Mono (latin + latin-ext)
 │   ├── js/main.js            # ~65 sətir vanilla JS, asılılıqsız
-│   └── img/                  # logo və favicon (SVG)
+│   ├── img/                  # logo (SVG, vektor) və favicon
+│   └── img/source/           # müştərinin yüklədiyi orijinal fayllar
 ├── robots.txt
 ├── sitemap.xml
 └── .nojekyll                 # GitHub Pages üçün
@@ -60,6 +61,25 @@ isti bozlardır — təsadüfi boz deyil.
 | Başlıqlar | **Archivo** (sənaye qrotesk, dəyişkən en oxu) |
 | Mətn | **Inter Tight** |
 | Etiket, rəqəm, cədvəl | **JetBrains Mono** |
+
+
+## Logo faylları
+
+Müştərinin göndərdiyi `.svg` faylları əslində SVG içinə yerləşdirilmiş **rastr (PNG)**
+şəkillər idi — quşda heç bir vektor həndəsəsi yox idi. Ona görə quş yenidən vektorlaşdırıldı
+(potrace), söz nişanının hərf konturları isə orijinal lockup faylından olduğu kimi çıxarıldı.
+Nəticə tam vektordur: istənilən ölçüdə kəskin, kiçik həcmli.
+
+| Fayl | İstifadə |
+|---|---|
+| `logo-mark.svg` / `logo-mark-light.svg` | təkcə quş — açıq / tünd fon |
+| `logo-type.svg` / `logo-type-light.svg` | təkcə söz nişanı — açıq / tünd fon |
+| `logo-lockup.svg` / `logo-lockup-light.svg` | rəsmi üfüqi lockup |
+| `favicon.svg` | brauzer nişanı |
+| `source/original-mark.svg`, `source/original-lockup.svg` | göndərilmiş orijinal fayllar (rastr) |
+
+Saytın başlığı və altlığı `logo-mark` + `logo-type` cütündən istifadə edir — bu, lockup-a
+nisbətən kiçik ölçülərdə söz nişanını oxunaqlı saxlayır.
 
 ## Hərəkət
 
@@ -98,10 +118,7 @@ Aşağıdakılar hazırda yer tutucudur (placeholder):
    (`https://wa.me/994000000000`). Hər HTML faylında `Ctrl+F` ilə əvəz edin.
 2. **Domen** — `https://peregrine.az` (canonical, og, `sitemap.xml`, `robots.txt`).
 3. **Qiymətlər** — mətndəki `[X] AZN`, `[X] AZN/ay` və `[X] iş günü` dəyərləri.
-4. **Logo** — `assets/img/logo-mark.svg` və `favicon.svg` rəsmi logo faylına əsasən
-   yenidən çəkilmiş **yaxınlaşdırmadır**. Orijinal SVG/PNG faylı ilə mütləq əvəz edilməlidir
-   (eyni `viewBox`, eyni fayl adı — başqa dəyişiklik lazım deyil).
-5. **Əlaqə forması** — hazırda backend yoxdur; forma məlumatları `mailto:` ilə e-poçt
+4. **Əlaqə forması** — hazırda backend yoxdur; forma məlumatları `mailto:` ilə e-poçt
    proqramına ötürülür. Formspree, Web3Forms və ya öz endpoint-inizlə əvəz edilə bilər
    (`assets/js/main.js` → `misc()`).
 
