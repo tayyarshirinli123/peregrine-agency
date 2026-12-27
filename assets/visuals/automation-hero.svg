@@ -1,7 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none" stroke="#2B2B2B" stroke-width="1.5">
-  <path d="M96 96V304H304V200"/>
-  <path d="M96.0 32.0L151.4 64.0L151.4 128.0L96.0 160.0L40.6 128.0L40.6 64.0Z" fill="#F4F1EA"/>
-  <path d="M96.0 240.0L151.4 272.0L151.4 336.0L96.0 368.0L40.6 336.0L40.6 272.0Z" fill="#F4F1EA"/>
-  <path d="M304.0 240.0L359.4 272.0L359.4 336.0L304.0 368.0L248.6 336.0L248.6 272.0Z" fill="#F4F1EA"/>
-  <path d="M304.0 50.0L373.3 90.0L373.3 170.0L304.0 210.0L234.7 170.0L234.7 90.0Z" fill="#FF622C" stroke="#FF622C"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <path d="M120.0 24.0L203.1 72.0L203.1 168.0L120.0 216.0L36.9 168.0L36.9 72.0Z" fill="none" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M286.0 120.0L369.1 168.0L369.1 264.0L286.0 312.0L202.9 264.0L202.9 168.0Z" fill="none" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120.0 242.0L180.6 277.0L180.6 347.0L120.0 382.0L59.4 347.0L59.4 277.0Z" fill="none" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120.0 86.0L149.4 103.0L149.4 137.0L120.0 154.0L90.6 137.0L90.6 103.0Z" fill="#FF8A3D" stroke="#FF8A3D" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M154 120L286 216L120 312" fill="none" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M286.0 204.0L296.4 210.0L296.4 222.0L286.0 228.0L275.6 222.0L275.6 210.0Z" fill="#FFFFFF" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  <path d="M120.0 300.0L130.4 306.0L130.4 318.0L120.0 324.0L109.6 318.0L109.6 306.0Z" fill="#FFFFFF" stroke="#CBC7BC" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
 </svg>

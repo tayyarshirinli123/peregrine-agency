@@ -7,6 +7,7 @@ const contactLinks = {
 };
 document.querySelectorAll("[data-contact]").forEach((a) => {
   a.href = contactLinks[a.dataset.contact];
+  if ("show" in a.dataset) a.textContent = CONFIG[a.dataset.contact];
 });
 
 // 2. Mobile menu and services dropdown
