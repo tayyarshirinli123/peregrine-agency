@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" fill="none" stroke="#2B2B2B" stroke-width="1.5">
+  <style>
+    .p { stroke: #FF622C; stroke-width: 4; stroke-dasharray: 9 200; stroke-dashoffset: 9; animation: run 4.8s cubic-bezier(.75, 0, .15, 1) infinite; }
+    @keyframes run { 70%, 100% { stroke-dashoffset: -100; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <path d="M70 80H150a20 20 0 0 1 20 20V260a20 20 0 0 0 20 20H390"/>
+  <path d="M70 210H150a20 20 0 0 1 20 20V260a20 20 0 0 0 20 20H390"/>
+  <path d="M70 350H150a20 20 0 0 0 20 -20V300a20 20 0 0 1 20 -20H390"/>
+  <path d="M70 480H150a20 20 0 0 0 20 -20V300a20 20 0 0 1 20 -20H390"/>
+  <path d="M390 280H400a20 20 0 0 0 20 -20V165a20 20 0 0 1 20 -20H490"/>
+  <path d="M390 280H490"/>
+  <path d="M390 280H400a20 20 0 0 1 20 20V395a20 20 0 0 0 20 20H490"/>
+  <path class="p" style="animation-delay:0.3s" pathLength="100" d="M70 80H150a20 20 0 0 1 20 20V260a20 20 0 0 0 20 20H390H400a20 20 0 0 1 20 20V395a20 20 0 0 0 20 20H490"/>
+  <path class="p" style="animation-delay:1.9s" pathLength="100" d="M70 350H150a20 20 0 0 0 20 -20V300a20 20 0 0 1 20 -20H390H400a20 20 0 0 0 20 -20V165a20 20 0 0 1 20 -20H490"/>
+  <path class="p" style="animation-delay:3.5s" pathLength="100" d="M70 480H150a20 20 0 0 0 20 -20V300a20 20 0 0 1 20 -20H390H490"/>
+  <rect x="22" y="56" width="48" height="48" fill="#F4F1EA"/><path stroke-width="5" d="M34 74H58M34 87H50"/>
+  <rect x="22" y="186" width="48" height="48" fill="#F4F1EA"/><path stroke-width="5" d="M34 204H58M34 217H50"/>
+  <rect x="22" y="326" width="48" height="48" fill="#F4F1EA"/><path stroke-width="5" d="M34 344H58M34 357H50"/>
+  <rect x="22" y="456" width="48" height="48" fill="#F4F1EA"/><path stroke-width="5" d="M34 474H58M34 487H50"/>
+  <rect x="230" y="220" width="120" height="120" fill="#2B2B2B"/><rect x="270" y="260" width="40" height="40" fill="#FF622C" stroke="none"/>
+  <circle cx="514" cy="145" r="24" fill="#F4F1EA"/><circle cx="514" cy="145" r="6" fill="#2B2B2B" stroke="none"/>
+  <circle cx="514" cy="280" r="24" fill="#F4F1EA"/><circle cx="514" cy="280" r="6" fill="#2B2B2B" stroke="none"/>
+  <circle cx="514" cy="415" r="24" fill="#F4F1EA"/><circle cx="514" cy="415" r="6" fill="#2B2B2B" stroke="none"/>
+</svg>

@@ -1,65 +1,74 @@
-/* ==========================================================================
-   peregrine agency — interaction layer
-   Deliberately small. Motion exists in three places only, and each one
-   reports something true: reading position, menu state, form state.
-   ========================================================================== */
-(function () {
-  'use strict';
+// 1. Contact links: <a data-contact="phone|whatsapp|email"> gets its href from config.js
+const digits = (s) => s.replace(/\D/g, "");
+const contactLinks = {
+  phone: `tel:+${digits(CONFIG.phone)}`,
+  whatsapp: `https://wa.me/${digits(CONFIG.whatsapp)}`,
+  email: `mailto:${CONFIG.email}`,
+};
+document.querySelectorAll("[data-contact]").forEach((a) => {
+  a.href = contactLinks[a.dataset.contact];
+});
 
-  var $ = function (s, c) { return (c || document).querySelector(s); };
-  var $$ = function (s, c) { return Array.prototype.slice.call((c || document).querySelectorAll(s)); };
+// 2. Mobile menu and services dropdown
+const nav = document.querySelector(".nav");
+const toggle = document.querySelector(".nav-toggle");
+const drop = document.querySelector(".drop");
+const dropButton = drop.querySelector("button");
+const setMenu = (open) => {
+  nav.classList.toggle("open", open);
+  toggle.setAttribute("aria-expanded", open);
+};
+const setDrop = (open) => {
+  drop.classList.toggle("open", open);
+  dropButton.setAttribute("aria-expanded", open);
+};
+toggle.addEventListener("click", () => setMenu(!nav.classList.contains("open")));
+dropButton.addEventListener("click", () => setDrop(!drop.classList.contains("open")));
+nav.addEventListener("click", (e) => {
+  if (e.target.closest("a")) { setMenu(false); setDrop(false); }
+});
+document.addEventListener("click", (e) => { if (!drop.contains(e.target)) setDrop(false); });
+document.addEventListener("keydown", (e) => {
+  if (e.key === "Escape") { setMenu(false); setDrop(false); }
+});
 
-  /* Reading position, drawn as the header's redline. ---------------------- */
-  var head = $('.head');
-  if (head) {
-    var onScroll = function () {
-      var h = document.documentElement.scrollHeight - window.innerHeight;
-      head.style.setProperty('--p', h > 0 ? Math.min(1, window.pageYOffset / h).toFixed(4) : 0);
-    };
-    window.addEventListener('scroll', onScroll, { passive: true });
-    window.addEventListener('resize', onScroll);
-    onScroll();
-  }
+// 3. Technology marquee: duplicate the list once so the loop is seamless
+document.querySelectorAll(".marquee-track").forEach((track) => {
+  const copy = track.firstElementChild.cloneNode(true);
+  copy.setAttribute("aria-hidden", "true");
+  track.append(copy);
+});
 
-  /* Menu. ----------------------------------------------------------------- */
-  var open = $('[data-menu-open]'), panel = $('.menu');
-  if (open && panel) {
-    var toggle = function (state) {
-      document.body.classList.toggle('is-menu', state);
-      document.body.classList.toggle('is-locked', state);
-      open.setAttribute('aria-expanded', String(state));
-      if (state) { var f = $('a', panel); if (f) f.focus(); } else { open.focus(); }
-    };
-    open.addEventListener('click', function () { toggle(true); });
-    $$('[data-menu-close], .menu a').forEach(function (el) {
-      el.addEventListener('click', function () { toggle(false); });
-    });
-    document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && document.body.classList.contains('is-menu')) toggle(false);
-    });
-  }
+// 4. Service tabs above the four stage cards (homepage)
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+const selectTab = (tab) => {
+  tabs.forEach((t) => {
+    const active = t === tab;
+    t.setAttribute("aria-selected", active);
+    t.tabIndex = active ? 0 : -1;
+    document.getElementById(t.getAttribute("aria-controls")).classList.toggle("active", active);
+  });
+};
+tabs.forEach((tab, i) => {
+  tab.addEventListener("click", () => selectTab(tab));
+  tab.addEventListener("keydown", (e) => {
+    const step = { ArrowRight: 1, ArrowLeft: -1 }[e.key];
+    if (!step) return;
+    const next = tabs[(i + step + tabs.length) % tabs.length];
+    selectTab(next);
+    next.focus();
+  });
+});
 
-  /* Contact form — no backend, so hand the message to the mail client. ----- */
-  var form = $('[data-form]');
-  if (form) {
-    form.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var d = new FormData(form);
-      var body = [
-        'Ad: ' + (d.get('name') || ''),
-        'Şirkət: ' + (d.get('company') || ''),
-        'E-poçt: ' + (d.get('email') || ''),
-        'Telefon: ' + (d.get('phone') || ''),
-        'Xidmət: ' + (d.get('service') || ''),
-        '', (d.get('message') || '')
-      ].join('\n');
-      window.location.href = 'mailto:' + form.getAttribute('data-form')
-        + '?subject=' + encodeURIComponent('Sayt müraciəti — ' + (d.get('company') || d.get('name') || ''))
-        + '&body=' + encodeURIComponent(body);
-      var note = $('[data-form-note]');
-      if (note) note.hidden = false;
-    });
-  }
-
-  $$('[data-year]').forEach(function (el) { el.textContent = new Date().getFullYear(); });
-})();
+// 5. Forms: show the chosen file name. Sending is not connected yet.
+document.querySelectorAll('input[type="file"]').forEach((input) => {
+  const label = input.nextElementSibling;
+  const text = label.textContent;
+  input.addEventListener("change", () => { label.textContent = input.files[0]?.name || text; });
+});
+document.querySelectorAll("form").forEach((form) => {
+  form.addEventListener("submit", (e) => {
+    e.preventDefault();
+    // TODO: send new FormData(form) to the chosen service
+  });
+});

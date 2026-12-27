@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 560" fill="none" stroke="#2B2B2B" stroke-width="1.5">
+  <style>
+    .row { animation: step 9s cubic-bezier(.75, 0, .15, 1) infinite; }
+    @keyframes step { 0%, 12% { transform: none; } 20%, 32% { transform: translateY(108px); } 40%, 52% { transform: translateY(54px); } 60%, 72% { transform: translateY(216px); } 80%, 92% { transform: translateY(162px); } 100% { transform: none; } }
+    @media (prefers-reduced-motion: reduce) { * { animation: none !important; } }
+  </style>
+  <rect x="20" y="40" width="380" height="300"/>
+  <rect x="60" y="80" width="400" height="320" fill="#F4F1EA"/>
+  <rect x="110" y="130" width="430" height="370" fill="#F4F1EA"/>
+  <path d="M110 174H540M220 174V500"/>
+  <path stroke-width="8" d="M130 152H190"/>
+  <path stroke-width="6" opacity="0.3" d="M130 206H186"/>
+  <path stroke-width="6" opacity="1" d="M130 240H198"/>
+  <path stroke-width="6" opacity="0.3" d="M130 274H176"/>
+  <path stroke-width="6" opacity="0.3" d="M130 308H192"/>
+  <path stroke-width="6" opacity="0.3" d="M130 342H180"/>
+  <rect class="row" x="221" y="175" width="318" height="54" fill="#FF622C" stroke="none"/>
+  <path stroke-width="6" d="M244 202H330M376 202H430"/><rect x="488" y="193" width="18" height="18" fill="#2B2B2B"/>
+  <path opacity=".3" d="M220 229H540"/>
+  <path stroke-width="6" d="M244 256H310M376 256H420"/><rect x="488" y="247" width="18" height="18" fill="#2B2B2B"/>
+  <path opacity=".3" d="M220 283H540"/>
+  <path stroke-width="6" d="M244 310H342M376 310H440"/><rect x="488" y="301" width="18" height="18" fill="none"/>
+  <path opacity=".3" d="M220 337H540"/>
+  <path stroke-width="6" d="M244 364H300M376 364H416"/><rect x="488" y="355" width="18" height="18" fill="#2B2B2B"/>
+  <path opacity=".3" d="M220 391H540"/>
+  <path stroke-width="6" d="M244 418H326M376 418H436"/><rect x="488" y="409" width="18" height="18" fill="none"/>
+  <path opacity=".3" d="M220 445H540"/>
+  <path stroke-width="6" d="M244 472H316M376 472H424"/><rect x="488" y="463" width="18" height="18" fill="none"/>
+</svg>
