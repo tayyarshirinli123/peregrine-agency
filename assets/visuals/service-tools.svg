@@ -1,9 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 180" fill="none" stroke="#2B2B2B" stroke-width="1.5">
-  <rect x="1" y="1" width="318" height="178" fill="#EAE6DB" stroke="none"/>
-  <path d="M40 30V146H284"/>
-  <path d="M40 146v8M52 146v4M64 146v4M76 146v4M88 146v4M100 146v8M112 146v4M124 146v4M136 146v4M148 146v4M160 146v8M172 146v4M184 146v4M196 146v4M208 146v4M220 146v8M232 146v4M244 146v4M256 146v4M268 146v4M280 146v8"/>
-  <path opacity=".4" d="M40 146C100 120 160 104 284 100"/>
-  <path stroke="#FF622C" stroke-width="4" d="M40 146C90 80 160 54 284 48"/>
-  <path stroke-dasharray="4 5" d="M154 66V146M154 68H40"/>
-  <circle cx="154" cy="68" r="6" fill="#F4F1EA" stroke-width="3"/>
-</svg>

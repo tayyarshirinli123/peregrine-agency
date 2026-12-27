@@ -14,21 +14,21 @@
 </head>
 <body>
 
-<header class="header">
-  <div class="wrap header-row">
+<header class="nav">
+  <div class="wrap nav-row">
     <a class="logo" href="index.html"><img src="assets/logo/logo.svg" alt="peregrine agency" width="162" height="44"></a>
-    <button class="nav-toggle" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
-    <nav class="nav" id="nav">
-      <div class="drop">
-        <button type="button" aria-expanded="false">Xidmətlər</button>
-        <ul>
+    <button class="burger" type="button" aria-label="Menyu" aria-expanded="false" aria-controls="menu"><span></span><span></span><span></span></button>
+    <nav class="menu" id="menu">
+      <div class="dd">
+        <button class="dd-btn" type="button" aria-expanded="false">Xidmətlər</button>
+        <ul class="dd-panel">
           <li><a href="ferdi-proqram-teminati.html">Fərdi proqram təminatı</a></li>
           <li><a href="avtomatlasdirma.html">Avtomatlaşdırma</a></li>
           <li><a href="muhendislik-aletleri.html">Mühəndislik alətləri</a></li>
         </ul>
       </div>
       <a href="#haqqimizda">Haqqımızda</a>
-      <a class="btn btn-primary" href="#elaqe">Görüş təyin edin</a>
+      <a class="btn primary nav-cta" href="#elaqe">Görüş təyin edin</a>
       <div class="lang">
         <button type="button" aria-current="true">AZ</button> /
         <button type="button" disabled>EN</button> /
@@ -41,66 +41,74 @@
 <main>
 
 <section class="hero">
-  <div class="wrap hero-row">
-    <div>
-      <h1>Biznes proseslərinizi <mark>sistemləşdirir və avtomatlaşdırırıq</mark>.</h1>
-      <p class="lead">Müəssisələr üçün fərdi proqram təminatı, avtomatlaşdırma həlləri və mühəndislik alətləri hazırlayırıq.</p>
-      <div class="actions">
-        <a class="btn btn-primary" href="#elaqe">Görüş təyin edin</a>
+  <div class="wrap hero-grid">
+    <div class="copy">
+      <h1>Biznes proseslərinizi <span class="mark">sistemləşdirir və avtomatlaşdırırıq</span>.</h1>
+      <p class="lede">Müəssisələr üçün fərdi proqram təminatı, avtomatlaşdırma həlləri və mühəndislik alətləri hazırlayırıq.</p>
+      <div class="btn-row">
+        <a class="btn primary" href="#elaqe">Görüş təyin edin</a>
         <a class="btn desktop-only" data-contact="phone" href="#elaqe">Zəng edin</a>
         <a class="btn desktop-only" data-contact="whatsapp" href="#elaqe">WhatsApp-da yazın</a>
-        <a class="text-link" href="#xidmetler">Xidmətlər</a>
+        <a class="link-line" href="#xidmetler">Xidmətlər</a>
       </div>
     </div>
-    <img class="hero-visual" src="assets/visuals/home-hero.svg" alt="" width="560" height="560">
+    <img class="art" src="assets/visuals/home-hero.svg" alt="" width="400" height="400">
   </div>
 </section>
 
 <section class="marquee">
   <div class="wrap marquee-row">
-    <p class="label">İstifadə etdiyimiz texnologiyalar</p>
-    <div class="marquee-track">
+    <p class="marquee-title">İstifadə etdiyimiz texnologiyalar</p>
+    <div class="marquee-view">
       <ul>
-        <li><img src="assets/tech/appsheet.svg" alt="" width="24" height="24">AppSheet</li>
-        <li><img src="assets/tech/google-workspace.svg" alt="" width="24" height="24">Google Workspace</li>
-        <li><img src="assets/tech/apps-script.svg" alt="" width="24" height="24">Apps Script</li>
-        <li><img src="assets/tech/n8n.svg" alt="" width="24" height="24">n8n</li>
-        <li><img src="assets/tech/python.svg" alt="" width="24" height="24">Python</li>
-        <li><img src="assets/tech/microsoft-excel.svg" alt="" width="24" height="24">Microsoft Excel</li>
-        <li><img src="assets/tech/suni-intellekt.svg" alt="" width="24" height="24">Süni intellekt</li>
+        <li><img src="assets/tech/appsheet.svg" alt="" width="28" height="28">AppSheet</li>
+        <li><img src="assets/tech/google-workspace.svg" alt="" width="28" height="28">Google Workspace</li>
+        <li><img src="assets/tech/apps-script.svg" alt="" width="28" height="28">Apps Script</li>
+        <li><img src="assets/tech/n8n.svg" alt="" width="28" height="28">n8n</li>
+        <li><img src="assets/tech/python.svg" alt="" width="28" height="28">Python</li>
+        <li><img src="assets/tech/microsoft-excel.svg" alt="" width="28" height="28">Microsoft Excel</li>
+        <li><img src="assets/tech/suni-intellekt.svg" alt="" width="28" height="28">Süni intellekt</li>
       </ul>
     </div>
   </div>
 </section>
 
 <section class="section">
-  <div class="wrap summary">
-    <p class="intro"><strong>peregrine agency Bakıda fəaliyyət göstərən proqram təminatı və avtomatlaşdırma şirkətidir.</strong> Satış, maliyyə, əməliyyat və texniki komandaların istifadə etdiyi sistemləri layihələndirir, hazırlayır və tətbiq edir.</p>
-    <dl class="facts">
-      <div><dt>Kimlər üçün</dt><dd>İstehsal, xidmət, ticarət, tikinti və kənd təsərrüfatı sahələrində fəaliyyət göstərən kiçik və orta müəssisələr</dd></div>
-      <div><dt>Xidmətlər</dt><dd>Fərdi proqram təminatı, avtomatlaşdırma, mühəndislik alətləri</dd></div>
-      <div><dt>İcra qaydası</dt><dd>Hər xidmət üzrə dörd mərhələ</dd></div>
-      <div><dt>Qiymət</dt><dd>İlkin görüş ödənişsizdir. Qiymət hazırlanma başlamazdan əvvəl təsdiqlənir</dd></div>
-    </dl>
+  <div class="wrap narrow">
+    <div class="answer">
+      <p><strong>peregrine agency Bakıda fəaliyyət göstərən proqram təminatı və avtomatlaşdırma şirkətidir.</strong> Satış, maliyyə, əməliyyat və texniki komandaların istifadə etdiyi sistemləri layihələndirir, hazırlayır və tətbiq edir.</p>
+      <dl>
+        <dt>Kimlər üçün</dt>
+        <dd>İstehsal, xidmət, ticarət, tikinti və kənd təsərrüfatı sahələrində fəaliyyət göstərən kiçik və orta müəssisələr</dd>
+        <dt>Xidmətlər</dt>
+        <dd>Fərdi proqram təminatı, avtomatlaşdırma, mühəndislik alətləri</dd>
+        <dt>İcra qaydası</dt>
+        <dd>Hər xidmət üzrə dörd mərhələ</dd>
+        <dt>Qiymət</dt>
+        <dd>İlkin görüş ödənişsizdir. Qiymət hazırlanma başlamazdan əvvəl təsdiqlənir</dd>
+      </dl>
+    </div>
   </div>
 </section>
 
-<section class="section tint">
+<section class="section white">
   <div class="wrap">
-    <p class="label">Problem</p>
-    <h2>Sistemləşdirmə zərurəti yaradan hallar</h2>
-    <div class="cards">
-      <article>
+    <div class="section-head">
+      <p class="eyebrow">Problem</p>
+      <h2>Sistemləşdirmə zərurəti yaradan hallar</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
         <h3>Dağınıq məlumat</h3>
-        <p>Satış, anbar və maliyyə məlumatları ayrı-ayrı cədvəllərdə saxlanılır, hesabat üçün əl ilə birləşdirilir.</p>
+        <p class="muted">Satış, anbar və maliyyə məlumatları ayrı-ayrı cədvəllərdə saxlanılır, hesabat üçün əl ilə birləşdirilir.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Şəxsdən asılı proses</h3>
-        <p>İşin icra qaydası sənədləşdirilmir və konkret əməkdaşın biliyindən asılı qalır.</p>
+        <p class="muted">İşin icra qaydası sənədləşdirilmir və konkret əməkdaşın biliyindən asılı qalır.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Gecikən hesabat</h3>
-        <p>Rəhbərlik satış, xərc və qalıq göstəricilərini yalnız ayın sonunda görür.</p>
+        <p class="muted">Rəhbərlik satış, xərc və qalıq göstəricilərini yalnız ayın sonunda görür.</p>
       </article>
     </div>
   </div>
@@ -108,111 +116,112 @@
 
 <section class="section" id="xidmetler">
   <div class="wrap">
-    <p class="label">Xidmətlər</p>
-    <h2>Üç ixtisaslaşmış xidmət istiqaməti</h2>
-    <div class="services">
-      <a href="ferdi-proqram-teminati.html">
-        <img src="assets/visuals/service-software.svg" alt="" width="320" height="180">
-        <span class="label">01</span>
+    <div class="section-head">
+      <p class="eyebrow">Xidmətlər</p>
+      <h2>Üç ixtisaslaşmış xidmət istiqaməti</h2>
+    </div>
+    <div class="grid grid-3">
+      <a class="card" href="ferdi-proqram-teminati.html">
+        <span class="eyebrow">01</span>
         <h3>Fərdi proqram təminatı</h3>
         <p>Şirkətin tələbləri əsasında hazırlanan idarəetmə sistemləri, veb və mobil tətbiqlər. Hazır proqramlar şirkətin iş prosesinə uyğun gəlmədikdə tətbiq olunur.</p>
-        <span class="text-link">Ətraflı</span>
+        <span class="card-foot">Ətraflı</span>
       </a>
-      <a href="avtomatlasdirma.html">
-        <img src="assets/visuals/service-automation.svg" alt="" width="320" height="180">
-        <span class="label">02</span>
+      <a class="card" href="avtomatlasdirma.html">
+        <span class="eyebrow">02</span>
         <h3>Avtomatlaşdırma</h3>
         <p>Təkrarlanan proseslərin təhlili və ən uyğun texnologiya ilə avtomatlaşdırılması. Əməkdaşların vaxtı əsasən əl ilə görülən əməliyyatlara sərf olunduqda tətbiq edilir.</p>
-        <span class="text-link">Ətraflı</span>
+        <span class="card-foot">Ətraflı</span>
       </a>
-      <a href="muhendislik-aletleri.html">
-        <img src="assets/visuals/service-tools.svg" alt="" width="320" height="180">
-        <span class="label">03</span>
+      <a class="card" href="muhendislik-aletleri.html">
+        <span class="eyebrow">03</span>
         <h3>Mühəndislik alətləri</h3>
         <p>Proqnozlaşdırma, maya dəyəri və texniki hesablamalar üçün ixtisaslaşmış alətlər. Hesablama çoxsaylı dəyişənlərdən asılı olduqda və ya müntəzəm təkrarlandıqda istifadə olunur.</p>
-        <span class="text-link">Ətraflı</span>
+        <span class="card-foot">Ətraflı</span>
       </a>
     </div>
   </div>
 </section>
 
-<section class="section dark" id="is-usulu">
+<section class="section white" id="is-usulu">
   <div class="wrap">
-    <p class="label">İş üsulu</p>
-    <h2>Hər xidmət üzrə dörd mərhələ</h2>
-    <div class="tabs" role="tablist">
-      <button type="button" role="tab" id="tab-software" aria-controls="stages-software" aria-selected="true">Fərdi proqram təminatı</button>
-      <button type="button" role="tab" id="tab-automation" aria-controls="stages-automation" aria-selected="false" tabindex="-1">Avtomatlaşdırma</button>
-      <button type="button" role="tab" id="tab-tools" aria-controls="stages-tools" aria-selected="false" tabindex="-1">Mühəndislik alətləri</button>
+    <div class="section-head">
+      <p class="eyebrow">İş üsulu</p>
+      <h2>Hər xidmət üzrə dörd mərhələ</h2>
+    </div>
+    <div class="btn-row tabs" role="tablist">
+      <button class="btn" type="button" role="tab" id="tab-software" aria-controls="stages-software" aria-selected="true">Fərdi proqram təminatı</button>
+      <button class="btn" type="button" role="tab" id="tab-automation" aria-controls="stages-automation" aria-selected="false" tabindex="-1">Avtomatlaşdırma</button>
+      <button class="btn" type="button" role="tab" id="tab-tools" aria-controls="stages-tools" aria-selected="false" tabindex="-1">Mühəndislik alətləri</button>
     </div>
     <div class="panels">
       <div class="panel active" id="stages-software" role="tabpanel" aria-labelledby="tab-software">
-        <ol class="stages">
+        <ol class="phases">
           <li>
-            <span class="label">Mərhələ 1</span>
+            <span class="phase-n">Mərhələ 1</span>
             <h3>İlkin görüş</h3>
             <p>Tələblər və ya mövcud texniki tapşırıq nəzərdən keçirilir, qiymət təklifi hazırlanır. Görüş ödənişsizdir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 2</span>
+            <span class="phase-n">Mərhələ 2</span>
             <h3>Layihələndirmə</h3>
             <p>Sistemin strukturu, funksiyaları və qəbul meyarları razılaşdırılır. Qiymət və müddət təsdiqlənir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 3</span>
+            <span class="phase-n">Mərhələ 3</span>
             <h3>İlk versiya</h3>
             <p>Əsas funksiyaları əhatə edən versiya hazırlanır və istifadəçilərə təqdim olunur.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 4</span>
+            <span class="phase-n">Mərhələ 4</span>
             <h3>Təkmilləşdirmə və təhvil</h3>
             <p>İstifadəçi rəyləri əsasında düzəlişlər edilir, sistem təlimlə birlikdə təhvil verilir.</p>
           </li>
         </ol>
       </div>
       <div class="panel" id="stages-automation" role="tabpanel" aria-labelledby="tab-automation">
-        <ol class="stages">
+        <ol class="phases">
           <li>
-            <span class="label">Mərhələ 1</span>
+            <span class="phase-n">Mərhələ 1</span>
             <h3>İlkin görüş</h3>
             <p>Prosesin icra qaydası və mövcud problemlər araşdırılır, qiymət təklifi hazırlanır. Görüş ödənişsizdir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 2</span>
+            <span class="phase-n">Mərhələ 2</span>
             <h3>Layihələndirmə</h3>
             <p>Problemə ən uyğun texnologiya seçilir, həllin sxemi hazırlanır. Qiymət və müddət təsdiqlənir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 3</span>
+            <span class="phase-n">Mərhələ 3</span>
             <h3>İlk versiya</h3>
             <p>Həllin ilk versiyası hazırlanır və mövcud iş qaydası ilə paralel tətbiq edilir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 4</span>
+            <span class="phase-n">Mərhələ 4</span>
             <h3>Təkmilləşdirmə və təhvil</h3>
             <p>Nəticələr qiymətləndirilir, zəruri düzəlişlər aparılır və yekun həll təhvil verilir.</p>
           </li>
         </ol>
       </div>
       <div class="panel" id="stages-tools" role="tabpanel" aria-labelledby="tab-tools">
-        <ol class="stages">
+        <ol class="phases">
           <li>
-            <span class="label">Mərhələ 1</span>
+            <span class="phase-n">Mərhələ 1</span>
             <h3>İlkin görüş</h3>
             <p>Hesablama metodu, ilkin məlumatlar və tələb olunan nəticələr nəzərdən keçirilir, qiymət təklifi hazırlanır. Görüş ödənişsizdir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 2</span>
+            <span class="phase-n">Mərhələ 2</span>
             <h3>Layihələndirmə</h3>
             <p>Alətin formatı, funksiyaları və hesablama metodu razılaşdırılır. Qiymət və müddət təsdiqlənir.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 3</span>
+            <span class="phase-n">Mərhələ 3</span>
             <h3>İlk versiya</h3>
             <p>Alət hazırlanır və şirkətin keçmiş məlumatları üzərində yoxlanılır.</p>
           </li>
           <li>
-            <span class="label">Mərhələ 4</span>
+            <span class="phase-n">Mərhələ 4</span>
             <h3>Təkmilləşdirmə və təhvil</h3>
             <p>Kənarlaşmalar aradan qaldırılır, alət metodologiya sənədi və təlimatla birlikdə təhvil verilir.</p>
           </li>
@@ -222,63 +231,74 @@
   </div>
 </section>
 
-<section class="section tint" id="qiymet">
+<section class="section" id="qiymet">
   <div class="wrap">
-    <p class="label">Qiymət</p>
-    <h2>Qiymətin formalaşması</h2>
-    <div class="prices">
-      <article>
-        <h3>İlkin görüş</h3>
-        <p class="price">Ödənişsiz</p>
-        <p>Proses və tələblər nəzərdən keçirilir, qiymət təklifi hazırlanır.</p>
-      </article>
-      <article>
-        <h3>Layihə</h3>
-        <p class="price">Sabit qiymət</p>
-        <p>Qiymət işin həcmi əsasında hesablanır və hazırlanma başlamazdan əvvəl təsdiqlənir.</p>
-      </article>
-      <article>
-        <h3>Dəstək və inkişaf</h3>
-        <p class="price">İstəyə bağlı</p>
-        <p>Təhvildən sonra texniki dəstək və yeni funksiyalar ayrıca razılaşdırılır.</p>
-      </article>
+    <div class="section-head">
+      <p class="eyebrow">Qiymət</p>
+      <h2>Qiymətin formalaşması</h2>
     </div>
+    <ul class="stats">
+      <li>
+        <h3>İlkin görüş</h3>
+        <p class="stat">Ödənişsiz</p>
+        <p class="muted">Proses və tələblər nəzərdən keçirilir, qiymət təklifi hazırlanır.</p>
+      </li>
+      <li>
+        <h3>Layihə</h3>
+        <p class="stat">Sabit qiymət</p>
+        <p class="muted">Qiymət işin həcmi əsasında hesablanır və hazırlanma başlamazdan əvvəl təsdiqlənir.</p>
+      </li>
+      <li>
+        <h3>Dəstək və inkişaf</h3>
+        <p class="stat">İstəyə bağlı</p>
+        <p class="muted">Təhvildən sonra texniki dəstək və yeni funksiyalar ayrıca razılaşdırılır.</p>
+      </li>
+    </ul>
   </div>
 </section>
 
-<section class="section" id="haqqimizda">
+<section class="section white" id="haqqimizda">
   <div class="wrap">
-    <div class="about">
-      <div>
-        <p class="label">Haqqımızda</p>
-        <h2>Mühəndislik əsaslı yanaşma</h2>
+    <div class="section-head">
+      <p class="eyebrow">Haqqımızda</p>
+      <h2>Mühəndislik əsaslı yanaşma</h2>
+    </div>
+    <div class="split">
+      <img src="assets/visuals/home-about.svg" alt="" width="640" height="360">
+      <div class="stack">
         <p>Şirkətin fəaliyyəti proses mühəndisliyi, sistem mühəndisliyi və proqram təminatı sahələrindəki biliklərə əsaslanır. Müəssisələrin gündəlik işində istifadə olunan sistemlər və hesablama alətləri hazırlayırıq.</p>
         <p>Hər layihə mövcud prosesin və tələblərin öyrənilməsi ilə başlayır. Həll həmin tələblər əsasında layihələndirilir, ilk versiya istifadəçilərə təqdim olunur və onların rəyləri əsasında təkmilləşdirilir.</p>
       </div>
-      <img src="assets/visuals/home-about.svg" alt="" width="480" height="400">
     </div>
-    <h2 class="sub">Dəyərlərimiz</h2>
-    <div class="columns">
-      <article>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Dəyərlərimiz</h2>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
         <h3>Çeviklik</h3>
-        <p>Sürətli, birbaşa. İşi irəli aparmayan hər şeyə qarşı səbirsizik.</p>
+        <p class="muted">Sürətli, birbaşa. İşi irəli aparmayan hər şeyə qarşı səbirsizik.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Dəqiqlik</h3>
-        <p>Hər detalda, hər dəfə planlı və dəqiqik.</p>
+        <p class="muted">Hər detalda, hər dəfə planlı və dəqiqik.</p>
       </article>
-      <article>
+      <article class="card">
         <h3>Sadəlik</h3>
-        <p>Necə işlədiyimizdə, nə qurduğumuzda və bunu necə ifadə etdiyimizdə sadəyik.</p>
+        <p class="muted">Necə işlədiyimizdə, nə qurduğumuzda və bunu necə ifadə etdiyimizdə sadəyik.</p>
       </article>
     </div>
   </div>
 </section>
 
-<section class="section tint" id="suallar">
-  <div class="wrap split">
-    <div>
-      <p class="label">Suallar</p>
+<section class="section white" id="suallar">
+  <div class="wrap side">
+    <div class="section-head">
+      <p class="eyebrow">Suallar</p>
       <h2>Tez-tez verilən suallar</h2>
     </div>
     <div class="faq">
@@ -306,11 +326,11 @@
   </div>
 </section>
 
-<section class="section dark" id="elaqe">
-  <div class="wrap split">
-    <div>
+<section class="section" id="elaqe">
+  <div class="wrap side">
+    <div class="section-head">
       <h2>Layihənizi müzakirə edək</h2>
-      <p class="lead">İlkin görüş ödənişsizdir. Müraciətinizi göndərin, görüş vaxtı sizinlə razılaşdırılacaq.</p>
+      <p class="lede">İlkin görüş ödənişsizdir. Müraciətinizi göndərin, görüş vaxtı sizinlə razılaşdırılacaq.</p>
     </div>
     <form class="form">
       <label class="field">
@@ -329,29 +349,31 @@
         <span class="field-label">E-poçt</span>
         <input name="e-poct" type="email" autocomplete="email">
       </label>
-      <fieldset class="field wide">
-        <legend class="field-label">Xidmət</legend>
-        <div class="choices">
-          <label><input type="radio" name="xidmet" value="Fərdi proqram təminatı"><span>Fərdi proqram təminatı</span></label>
-          <label><input type="radio" name="xidmet" value="Avtomatlaşdırma"><span>Avtomatlaşdırma</span></label>
-          <label><input type="radio" name="xidmet" value="Mühəndislik alətləri"><span>Mühəndislik alətləri</span></label>
-        </div>
-      </fieldset>
-      <fieldset class="field wide">
-        <legend class="field-label">Əməkdaşların sayı</legend>
-        <div class="choices">
-          <label><input type="radio" name="emekdaslarin-sayi" value="1–10"><span>1–10</span></label>
-          <label><input type="radio" name="emekdaslarin-sayi" value="11–50"><span>11–50</span></label>
-          <label><input type="radio" name="emekdaslarin-sayi" value="51–250"><span>51–250</span></label>
-          <label><input type="radio" name="emekdaslarin-sayi" value="250-dən çox"><span>250-dən çox</span></label>
-        </div>
-      </fieldset>
-      <label class="field wide">
-        <span class="field-label">Layihənin təsviri</span>
-        <textarea name="layihenin-tesviri" rows="3"></textarea>
+      <label class="field">
+        <span class="field-label">Xidmət</span>
+        <select name="xidmet">
+          <option value=""></option>
+          <option>Fərdi proqram təminatı</option>
+          <option>Avtomatlaşdırma</option>
+          <option>Mühəndislik alətləri</option>
+        </select>
       </label>
-      <div class="actions wide">
-        <button class="btn btn-primary" type="submit">Görüş təyin edin</button>
+      <label class="field">
+        <span class="field-label">Əməkdaşların sayı</span>
+        <select name="emekdaslarin-sayi">
+          <option value=""></option>
+          <option>1–10</option>
+          <option>11–50</option>
+          <option>51–250</option>
+          <option>250-dən çox</option>
+        </select>
+      </label>
+      <label class="field full">
+        <span class="field-label">Layihənin təsviri</span>
+        <textarea name="layihenin-tesviri" rows="4"></textarea>
+      </label>
+      <div class="btn-row full">
+        <button class="btn primary" type="submit">Görüş təyin edin</button>
         <a class="btn" data-contact="phone" href="#elaqe">Zəng edin</a>
         <a class="btn" data-contact="whatsapp" href="#elaqe">WhatsApp-da yazın</a>
       </div>
@@ -362,52 +384,54 @@
 </main>
 
 <footer class="footer">
-  <div class="wrap footer-cols">
-    <div>
-      <img src="assets/logo/logo-light.svg" alt="peregrine agency" width="162" height="44">
-      <p>Proqram təminatı və avtomatlaşdırma</p>
-      <p>Bakı, Azərbaycan</p>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="footer-about">
+        <img src="assets/logo/logo.svg" alt="peregrine agency" width="162" height="44">
+        <p>Proqram təminatı və avtomatlaşdırma</p>
+        <p>Bakı, Azərbaycan</p>
+      </div>
+      <div>
+        <h2 class="eyebrow">Xidmətlər</h2>
+        <ul>
+          <li><a href="ferdi-proqram-teminati.html">Fərdi proqram təminatı</a></li>
+          <li><a href="avtomatlasdirma.html">Avtomatlaşdırma</a></li>
+          <li><a href="muhendislik-aletleri.html">Mühəndislik alətləri</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="eyebrow">Şirkət</h2>
+        <ul>
+          <li><a href="#haqqimizda">Haqqımızda</a></li>
+          <li><a href="#is-usulu">İş üsulu</a></li>
+          <li><a href="#qiymet">Qiymət</a></li>
+          <li><a href="#suallar">Suallar</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2 class="eyebrow">Əlaqə</h2>
+        <ul>
+          <li><a data-contact="phone" href="#elaqe">Zəng edin</a></li>
+          <li><a data-contact="whatsapp" href="#elaqe">WhatsApp-da yazın</a></li>
+          <li><a data-contact="email" href="#elaqe">E-poçt göndərin</a></li>
+        </ul>
+      </div>
     </div>
-    <div>
-      <h2>Xidmətlər</h2>
-      <ul>
-        <li><a href="ferdi-proqram-teminati.html">Fərdi proqram təminatı</a></li>
-        <li><a href="avtomatlasdirma.html">Avtomatlaşdırma</a></li>
-        <li><a href="muhendislik-aletleri.html">Mühəndislik alətləri</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Şirkət</h2>
-      <ul>
-        <li><a href="#haqqimizda">Haqqımızda</a></li>
-        <li><a href="#is-usulu">İş üsulu</a></li>
-        <li><a href="#qiymet">Qiymət</a></li>
-        <li><a href="#suallar">Suallar</a></li>
-      </ul>
-    </div>
-    <div>
-      <h2>Əlaqə</h2>
-      <ul>
-        <li><a data-contact="phone" href="#elaqe">Zəng edin</a></li>
-        <li><a data-contact="whatsapp" href="#elaqe">WhatsApp-da yazın</a></li>
-        <li><a data-contact="email" href="#elaqe">E-poçt göndərin</a></li>
-      </ul>
-    </div>
-  </div>
-  <div class="wrap footer-end">
-    <span>© peregrine agency</span>
-    <span>Məxfilik siyasəti</span>
-    <div class="lang">
-      <button type="button" aria-current="true">AZ</button> /
-      <button type="button" disabled>EN</button> /
-      <button type="button" disabled>RU</button>
+    <div class="footer-bottom">
+      <span>© peregrine agency</span>
+      <span>Məxfilik siyasəti</span>
+      <div class="lang">
+        <button type="button" aria-current="true">AZ</button> /
+        <button type="button" disabled>EN</button> /
+        <button type="button" disabled>RU</button>
+      </div>
     </div>
   </div>
 </footer>
 
 <div class="float-bar">
-  <a data-contact="phone" href="#elaqe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Zəng edin</a>
-  <a data-contact="whatsapp" href="#elaqe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.6zM8.5 8.5c0 4 3 7 7 7l1-2-2.2-1-1 1a5 5 0 0 1-2.8-2.8l1-1-1-2.2z"/></svg>WhatsApp-da yazın</a>
+  <a class="btn" data-contact="phone" href="#elaqe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2z"/></svg>Zəng edin</a>
+  <a class="btn primary" data-contact="whatsapp" href="#elaqe"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.6-4.8A9 9 0 1 1 8 19.6zM8.5 8.5c0 4 3 7 7 7l1-2-2.2-1-1 1a5 5 0 0 1-2.8-2.8l1-1-1-2.2z"/></svg>WhatsApp-da yazın</a>
 </div>
 
 <script src="assets/js/config.js"></script>

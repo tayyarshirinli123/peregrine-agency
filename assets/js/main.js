@@ -10,9 +10,9 @@ document.querySelectorAll("[data-contact]").forEach((a) => {
 });
 
 // 2. Mobile menu and services dropdown
-const nav = document.querySelector(".nav");
-const toggle = document.querySelector(".nav-toggle");
-const drop = document.querySelector(".drop");
+const nav = document.querySelector(".menu");
+const toggle = document.querySelector(".burger");
+const drop = document.querySelector(".dd");
 const dropButton = drop.querySelector("button");
 const setMenu = (open) => {
   nav.classList.toggle("open", open);
@@ -33,7 +33,7 @@ document.addEventListener("keydown", (e) => {
 });
 
 // 3. Technology marquee: duplicate the list once so the loop is seamless
-document.querySelectorAll(".marquee-track").forEach((track) => {
+document.querySelectorAll(".marquee-view").forEach((track) => {
   const copy = track.firstElementChild.cloneNode(true);
   copy.setAttribute("aria-hidden", "true");
   track.append(copy);

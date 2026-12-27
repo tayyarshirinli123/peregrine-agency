@@ -11,9 +11,9 @@ Plain HTML, CSS and JavaScript. No build step: open `index.html` in a browser, o
 | `assets/js/config.js` | **Phone, WhatsApp, email (placeholders)** |
 | `assets/js/main.js` | Menu, marquee, stage tabs, forms |
 | `assets/css/style.css` | All styles; colors, fonts and spacing are at the top |
-| `assets/visuals/` | Hero and section visuals, see its README |
+| `assets/visuals/` | Hero and about visuals, see its README |
 | `assets/tech/` | Technology logos |
-| `assets/logo/` | Logo for light and dark backgrounds, favicon |
+| `assets/logo/` | Logo and favicon |
 
 The header and footer are repeated in each page, so change them in all four files.
 
